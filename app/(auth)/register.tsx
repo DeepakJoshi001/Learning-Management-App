@@ -1,4 +1,4 @@
-import RegistrationScreen from '../src/features/auth/screens/RegistrationScreen';
+import RegistrationScreen from '@/src/features/screens/auth/RegistrationScreen';
 
 export default function RegisterLayout() {
     return <RegistrationScreen />;

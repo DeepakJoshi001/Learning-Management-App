@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "840541549318",
+    "project_id": "fir-notification-7ad57",
+    "storage_bucket": "fir-notification-7ad57.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:840541549318:android:12a1b7ade995a8ecf3a487",
+        "android_client_info": {
+          "package_name": "com.app.lmsapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3CdAhM4eq6KHL-ja5V4YVG4hesBe3fWA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
