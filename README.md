@@ -19,7 +19,7 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
 3. Start the app
 
    ```bash
-   npx expo start
+   npm run android
    ```
 
 In the output, you'll find options to open the app in a
